@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "AI Focus Blocker",
+  "version": "1.0",
+  "description": "Block AI tools during problem solving sessions",
+
+  "permissions": [
+    "tabs",
+    "storage"
+  ],
+
+  "host_permissions": [
+    "<all_urls>"
+  ],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

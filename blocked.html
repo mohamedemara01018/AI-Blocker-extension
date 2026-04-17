@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Blocked</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #000;
+      color: white;
+      text-align: center;
+      margin-top: 100px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 id="msg"></h1>
+  <p>AI tools are disabled while you are focusing.</p>
+
+  <script>
+    const messages = [
+      "حلها بنفسك ",
+      "انت قدها ",
+      "No AI. Real skills only.",
+      "Focus mode ON ",
+      "You are stronger than copy-paste"
+    ];
+
+    document.getElementById("msg").textContent =
+      messages[Math.floor(Math.random() * messages.length)];
+  </script>
+
+</body>
+</html>

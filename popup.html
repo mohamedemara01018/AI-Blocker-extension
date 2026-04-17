@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>AI Focus</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      width: 200px;
+    }
+
+    input {
+      width: 60px;
+      padding: 5px;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    button {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      cursor: pointer;
+      border: none;
+      background: #00c853;
+      color: white;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h3>Focus Mode 🔥</h3>
+  <!DOCTYPE html>
+  <html>
+
+  <head>
+    <title>Blocked</title>
+    <style>
+      body {
+        font-family: Arial;
+        background: #000;
+        color: white;
+        text-align: center;
+        margin-top: 100px;
+      }
+    </style>
+  </head>
+
+  <body>
+
+    <h1 id="msg"></h1>
+    <p>AI tools are disabled while you are focusing.</p>
+
+    <script>
+      const messages = [
+        "حلها بنفسك ",
+        "انت قدها ",
+        "No AI. Real skills only.",
+        "Focus mode ON ",
+        "You are stronger than copy-paste"
+      ];
+
+      document.getElementById("msg").textContent =
+        messages[Math.floor(Math.random() * messages.length)];
+    </script>
+
+  </body>
+
+  </html>
+
+  <div id="timeDisplay" style="margin-top:10px; font-size:18px; font-weight:bold; color:#00e5ff;">
+    remaining: 00:00
+  </div>
+
+  <input id="minutes" type="number" placeholder="min" />
+
+  <button id="start">Start Focus</button>
+  <button id="toggle">Toggle Block</button>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>
